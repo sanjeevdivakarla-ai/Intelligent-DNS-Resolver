@@ -1,0 +1,38 @@
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+.idea/
+.antigravity/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# PCAP captures (potentially sensitive network traffic)
+*.pcap
+*.pcapng
+
+# Python test cache
+.pytest_cache/
+
+# Generated experiment outputs
+ap_topsis_results/*/
+
+# Keep a selected sample run if explicitly needed
+!ap_topsis_results/sample/
